@@ -1,7 +1,7 @@
 plugins {
     id 'eclipse'
     id 'idea'
-    id 'net.minecraftforge.gradle' version '6.0.16'
+    id 'net.minecraftforge.gradle' version '6.0,6.2'
 }
 
 version = "1.0.0"
@@ -28,7 +28,7 @@ minecraft {
 }
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.1.106'
+    minecraft 'net.minecraftforge:forge:1.20.1-47.1.47'
 }
 
 tasks.withType(ProcessResources).configureEach {
